@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Playwright specific
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers/
+trace.zip
+
+# Screenshots and Videos (якщо зберігаються локально)
+screenshots/
+videos/
+
+# Django (якщо інтегровано)
+db.sqlite3
+media/
+staticfiles/
+.env
+
+# Логи та тимчасові файли
+*.log
+fatal_error.png
+debug_error.png
+.DS_Store
